@@ -1243,6 +1243,89 @@ details .a{font-size:15px}
   .pillars{grid-template-columns:1fr}
   .wm-concept{width:260px;height:260px}
 }
+
+/* ===== B6: depth & contrast ===== */
+:root{
+  --teal-deep:#4a2f22;
+  --teal-night:#36211a;
+  --ink:#2e2119;
+  --ink-soft:#5e4a3b;
+  --coral:#d4573f;
+  --coral-light:#ec8f6c;
+  --gold:#bf8a22;
+  --gold-light:#efcf6a;
+  --rose:#d65a6e;
+  --cream:#fbefca;
+  --sand:#f4e0a6;
+}
+body{color:var(--ink)}
+.btn-gold{background:linear-gradient(100deg,#ec8f6c,#d4573f 60%,#b8432f);box-shadow:0 10px 26px rgba(180,67,47,.32)}
+.offer{background:linear-gradient(100deg,#e27f5d,#c94a37)}
+.marquee{background:linear-gradient(90deg,#d9654c,#b8432f)}
+.kodawari{background:linear-gradient(160deg,#e98a63 0%,#cf563f 55%,#a63a2f 100%)}
+.closing{background:linear-gradient(160deg,#e98a63 0%,#c94b39 55%,#9c352b 100%)}
+.menu-card.teal .top{background:linear-gradient(160deg,#e27f5d,#bf4733)}
+.hero{background:radial-gradient(760px 520px at 88% 8%,rgba(255,214,120,.7),transparent 62%),radial-gradient(620px 460px at 6% 96%,rgba(236,143,108,.38),transparent 62%),linear-gradient(180deg,#fffaf0 0%,#fbeac0 100%)}
+.concern,.menu,.faq{background:#fbefca}
+.gallery{background:linear-gradient(180deg,#fdf6e3,#f8e6bd)}
+/* deep cocoa accent band */
+.stats{background:linear-gradient(180deg,#3e281e,#2e1d16);border-bottom:0}
+.stats::before{opacity:.5}
+.stat b{color:#f7e2b0}
+.stat b.num{color:#f0a37f}
+.stat b.num small{color:#cdb69a}
+.stat span{color:#d9c3a5}
+.stat + .stat::before{background:linear-gradient(180deg,transparent,rgba(239,207,106,.6),transparent)}
+
+/* ===== B6: hero-bottom copy no awkward wrap ===== */
+.hero-bottom .wrap{grid-template-columns:1.05fr .95fr}
+.big-copy h2{font-size:clamp(30px,3.6vw,48px);white-space:nowrap}
+
+/* ===== B6: gallery fill ===== */
+.ba-grid{grid-template-columns:repeat(2,1fr)}
+.ba-card:nth-child(3){grid-column:auto;width:auto;justify-self:stretch}
+.ba-points{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.ba-points span{font-size:12px;letter-spacing:.12em;padding:3px 12px;border-radius:999px;background:#fff;border:1px solid rgba(191,138,34,.55);color:var(--teal-deep)}
+.ba-points + p{margin-top:8px}
+.ba-cta{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;padding:22px!important;background:linear-gradient(150deg,#3e281e,#5a3826)!important;border-radius:28px 8px 28px 8px!important;color:#f7e2b0}
+.ba-cta figure{border-radius:16px 4px 16px 4px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.ba-cta figure img{width:100%;height:100%;object-fit:cover}
+.ba-cta-text{text-align:left}
+.ba-cta-lead{font-family:"Noto Serif JP",serif;font-weight:600;font-size:22px!important;line-height:1.55;letter-spacing:.08em;color:#fff!important;margin:0 0 10px!important;text-align:left!important}
+.ba-cta-lead em{font-style:normal;color:#f0a37f}
+.ba-cta-text p:not(.ba-cta-lead){font-size:14px!important;color:#d9c3a5!important;text-align:left!important;line-height:1.75;margin:0 0 16px!important}
+.ba-cta .btn{padding:13px 20px;font-size:13.5px;width:100%}
+
+/* ===== B6: flow text centered ===== */
+.flow-item p{text-align:center}
+.flow-item ul{display:inline-block;text-align:left;margin-left:auto;margin-right:auto}
+.flow-item{text-align:center}
+
+@media (max-width:1100px){
+  .big-copy h2{white-space:normal}
+}
+@media (max-width:760px){
+  .ba-grid{grid-template-columns:1fr}
+  .ba-cta{grid-template-columns:1fr;text-align:center}
+  .ba-cta figure{aspect-ratio:16/10}
+  .ba-cta-text,.ba-cta-lead,.ba-cta-text p{text-align:center!important}
+}
+
+/* ===== B6 fixes ===== */
+.marquee.marquee-alt{background:linear-gradient(90deg,#fbefca,#f4dfa8);color:var(--teal-deep)}
+.ba-cta{grid-template-columns:.9fr 1.1fr}
+.ba-cta-lead{font-size:20px!important;letter-spacing:.04em}
+.ba-cta-lead em{white-space:nowrap}
+
+@media (max-width:1100px){
+  .hero-bottom .wrap{grid-template-columns:1fr}
+  .big-copy{text-align:center}
+}
+
+@media (max-width:760px){
+  .ba-cta{grid-template-columns:1fr}
+  .ba-cta figure{aspect-ratio:16/10}
+}
 </style>
 </head>
 <body>
@@ -1408,7 +1491,7 @@ details .a{font-size:15px}
           <div class="arw">➜</div>
           <div class="shot frame after"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><div class="img"><img src="img/ba2-after.jpg" alt="After" loading="lazy"></div><span>AFTER</span></div>
         </div>
-        <p><b>表情まで、やわらかく</b>眉と目元のバランスを整えただけで、自然と笑顔に。</p>
+        <div class="ba-points"><span>眉</span><span>目元</span></div><p><b>表情まで、やわらかく</b>眉と目元のバランスを整えただけで、自然と笑顔に。</p>
       </div>
       <div class="ba-card rv">
         <div class="ba-pair">
@@ -1416,7 +1499,7 @@ details .a{font-size:15px}
           <div class="arw">➜</div>
           <div class="shot frame after"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><div class="img"><img src="img/ba4-after.jpg" alt="After" loading="lazy"></div><span>AFTER</span></div>
         </div>
-        <p><b>くすみを飛ばして、凛と</b>ベースの塗り方とリップの色選びで、顔色が一段明るく。</p>
+        <div class="ba-points"><span>ベース</span><span>リップ</span></div><p><b>くすみを飛ばして、凛と</b>ベースの塗り方とリップの色選びで、顔色が一段明るく。</p>
       </div>
       <div class="ba-card rv">
         <div class="ba-pair">
@@ -1424,7 +1507,15 @@ details .a{font-size:15px}
           <div class="arw">➜</div>
           <div class="shot frame after"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><div class="img"><img src="img/ba3-after.jpg" alt="After" loading="lazy"></div><span>AFTER</span></div>
         </div>
-        <p><b>目元に光を、唇に血色を</b>手持ちのアイシャドウとリップだけ。いつもの顔が、よそゆきの顔に。</p>
+        <div class="ba-points"><span>アイシャドウ</span><span>リップ</span></div><p><b>目元に光を、唇に血色を</b>手持ちのアイシャドウとリップだけ。いつもの顔が、よそゆきの顔に。</p>
+      </div>
+      <div class="ba-card ba-cta rv">
+        <figure><img src="img/pouch2.jpg" alt="受講生のいつものポーチ" loading="lazy"></figure>
+        <div class="ba-cta-text">
+          <p class="ba-cta-lead">使ったのは、<br><em>いつものポーチ</em>だけ。</p>
+          <p>新しいコスメは買い足していません。次は、あなたのポーチで。</p>
+          <a class="btn btn-gold" href="#form">ご予約・お問い合わせ</a>
+        </div>
       </div>
     </div>
 
