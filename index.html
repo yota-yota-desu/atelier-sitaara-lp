@@ -1326,6 +1326,27 @@ body{color:var(--ink)}
   .ba-cta{grid-template-columns:1fr}
   .ba-cta figure{aspect-ratio:16/10}
 }
+
+/* ===== B7: softer browns, gallery in one row ===== */
+:root{
+  --teal-deep:#5a3e2e;
+  --teal-night:#4a3426;
+  --ink:#38291f;
+  --ink-soft:#6b5544;
+}
+.stats{background:linear-gradient(180deg,#fff7e2,#fbe8c0);border-bottom:1px solid rgba(191,138,34,.35)}
+.stats::before{opacity:.6}
+.stat b{color:var(--teal-deep)}
+.stat b.num{color:var(--coral)}
+.stat b.num small{color:var(--ink-soft)}
+.stat span{color:var(--ink-soft)}
+.stat + .stat::before{background:linear-gradient(180deg,transparent,rgba(191,138,34,.6),transparent)}
+.ba-grid{grid-template-columns:repeat(3,1fr);gap:26px}
+.ba-pair{gap:14px;padding:16px 4px 22px}
+.ba-pair .arw{font-size:16px}
+@media (max-width:900px){
+  .ba-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}
+}
 </style>
 </head>
 <body>
@@ -1508,14 +1529,6 @@ body{color:var(--ink)}
           <div class="shot frame after"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><div class="img"><img src="img/ba3-after.jpg" alt="After" loading="lazy"></div><span>AFTER</span></div>
         </div>
         <div class="ba-points"><span>アイシャドウ</span><span>リップ</span></div><p><b>目元に光を、唇に血色を</b>手持ちのアイシャドウとリップだけ。いつもの顔が、よそゆきの顔に。</p>
-      </div>
-      <div class="ba-card ba-cta rv">
-        <figure><img src="img/pouch2.jpg" alt="受講生のいつものポーチ" loading="lazy"></figure>
-        <div class="ba-cta-text">
-          <p class="ba-cta-lead">使ったのは、<br><em>いつものポーチ</em>だけ。</p>
-          <p>新しいコスメは買い足していません。次は、あなたのポーチで。</p>
-          <a class="btn btn-gold" href="#form">ご予約・お問い合わせ</a>
-        </div>
       </div>
     </div>
 
