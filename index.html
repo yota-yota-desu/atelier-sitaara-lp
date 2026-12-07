@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Atelier Sitaara｜大人の女性のためのメイクレッスン ― あなたがまだ知らない、あなた自身の美しさに出会う</title>
-<meta name="description" content="いつもの化粧ポーチで2倍キレイ。メイクで、人生が変わる。売りつけないオトナ女子のメイクレッスンと、自分と繋がる対話セッション。LINE登録で無料オンライン相談。">
+<title>Atelier Sitaara｜オトナ女子のためのメイクレッスン ― あなたがまだ知らない、あなた自身の美しさに出会う</title>
+<meta name="description" content="いつもの化粧ポーチで2倍キレイ。化粧品は売らない、オトナ女子のためのメイクレッスンと対話セッション。LINE登録で無料オンライン相談。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -1144,6 +1144,15 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
   .ba .frame .img{width:104px}
   .quote-row{grid-template-columns:1fr}
 }
+
+/* ===== voice layout fix: photo left, quote right ===== */
+.quote-row{grid-template-columns:150px 1fr;gap:22px;align-items:center}
+.quote-row .pic{order:-1;width:150px;border-radius:75px 75px 12px 12px}
+.quote{font-size:clamp(15px,1.5vw,19px);letter-spacing:.04em}
+@media (max-width:760px){
+  .quote-row{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .quote-row .pic{width:170px;border-radius:85px 85px 12px 12px}
+}
 </style>
 </head>
 <body>
@@ -1214,7 +1223,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
           LINEで無料相談
         </a>
       </div>
-      <p class="hero-note">※ 高額な化粧品のご案内・しつこい勧誘は一切ありません</p>
+      <p class="hero-note">※ 化粧品の販売・しつこい勧誘は一切ありません</p>
     </div>
 
     <div class="arch">
@@ -1226,7 +1235,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
         <img class="main" src="img/main-b.jpg" alt="Atelier Sitaara 主宰・設樂由美" onerror="this.remove()">
         <div class="ph">MAIN VISUAL<br>（img/main.jpg を配置）</div>
       </div>
-      <div class="badge-round"><small>FOR ADULT WOMEN</small>大人の女性の<br>ための<br>メイクレッスン</div>
+      <div class="badge-round"><small>FOR ADULT WOMEN</small>オトナ女子の<br>ための<br>メイクレッスン</div>
     </div>
   </div>
 
@@ -1249,7 +1258,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
 <div class="offer">
   <div class="wrap">
     <span class="label">LP限定</span>
-    <p>LINE登録で <em>無料メルマガ</em> ＆ <em>オンライン相談</em> をプレゼント</p>
+    <p>LINE登録で、<em>無料メルマガ</em>と<em>無料オンライン相談</em></p>
     <a class="btn btn-line btn-sm" href="https://line.me/ti/p/1RGCKSx6XU" target="_blank" rel="noopener">今すぐ登録する</a>
   </div>
 </div>
@@ -1271,14 +1280,14 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
       <div class="vline"></div>
       <div class="change-msg">
         特別なテクニックより、<br>あなたに似合う<em>「いつものメイク」</em>で<br>驚くほどの美人力アップ！
-        <small>新しいコスメを買い足す必要はありません。いまポーチに入っているもので、「今の私」をもっと好きになる使い方を一緒に見つけます。</small>
+        <small>買い足しは不要。いまポーチにあるもので、「今の私」が好きになる使い方を見つけます。</small>
       </div>
     </div>
     <div class="pouch rv">
       <figure><img src="img/pouch1.jpg" alt="受講生のいつものポーチの中身" loading="lazy"><figcaption>受講生Aさんの「いつものポーチ」</figcaption></figure>
       <figure><img src="img/pouch2.jpg" alt="受講生のいつものポーチの中身" loading="lazy"><figcaption>受講生Bさんの「いつものポーチ」─ プチプラも使いかけもOK</figcaption></figure>
     </div>
-    <p class="pouch-note rv">このポーチの中身だけで、<em>下のBefore / After</em>は生まれています。</p>
+    <p class="pouch-note rv">下の<em>Before / After</em>は、すべてこの「いつものポーチ」だけ。</p>
   </div>
 </section>
 
@@ -1290,7 +1299,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
     <div class="orn-head rv">
       <span class="en">Before / After</span>
       <h2>「いつものメイク」で、<em>ここまで変わる</em></h2>
-      <p>受講生のみなさま。新しいコスメは1つも買い足していません。</p>
+      <p>受講生のみなさん。コスメは1つも買い足していません。</p>
     </div>
     <div class="ba-grid">
       <div class="ba-card rv">
@@ -1343,9 +1352,9 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
       <div class="check">メイクを習ったことがなく、何が似合うのか分からない</div>
       <div class="check">自分に自信がなくなってきた</div>
       <div class="check">家族や人間関係に、疲れ果てている</div>
-      <div class="check">もう1度オシャレを楽しみたい、これからの人生を謳歌したい</div>
+      <div class="check">もう1度、オシャレも人生も楽しみたい</div>
     </div>
-    <p class="concern-after rv">その気持ち、ぜんぶ持ってきてください。<br>Atelier Sitaaraは、<em>「私も変われる！」</em>と思えるあなたの<br>最初の一歩に寄り添う場所です。</p>
+    <p class="concern-after rv">その気持ちごと、来てください。<br>Atelier Sitaaraは、<em>「私も変われる」</em>と思えた日の<br>最初の一歩に寄り添う場所です。</p>
   </div>
 </section>
 
@@ -1364,7 +1373,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
         </div>
         <div>
           <h3><small>01</small>あなたに合わせた<br>オーダーメイドの<br>メイクレッスン</h3>
-          <p>いつものポーチの中身で。「売りつけない」から、本当に必要なことだけお伝えします。</p>
+          <p>いつものポーチの中身で。化粧品は売らないので、必要なことだけお伝えします。</p>
         </div>
       </div>
       <div class="koda rv">
@@ -1373,7 +1382,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
         </div>
         <div>
           <h3><small>02</small>心も輝く<br>トータルなサポート</h3>
-          <p>メイク×対話で、外見と内面の両方から。気持ちが言葉になるまで、何度でもじっくりお付き合いします。</p>
+          <p>メイク×対話で、外見と内面の両方から。気持ちが言葉になるまで、何度でも。</p>
         </div>
       </div>
       <div class="koda rv">
@@ -1382,7 +1391,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
         </div>
         <div>
           <h3><small>03</small>気軽に話せる<br>親しみやすいサロン</h3>
-          <p>「何を話せばいいか分からない」ところから始めて大丈夫。お茶を飲みながら話すように、ゆっくりと。</p>
+          <p>「何を話せばいいか分からない」からで大丈夫。お茶を飲みながら話すように。</p>
         </div>
       </div>
     </div>
@@ -1395,7 +1404,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
     <div class="panel rv">
       <div class="dia-title">お客様の声</div>
       <div class="quote-row">
-        <p class="quote">「メイクでこんなに<br>　自分が好きになるなんて…」<span class="who">（50代・女性）</span></p>
+        <p class="quote">「メイクでこんなに<br>自分が好きになるなんて…」<span class="who">（50代・女性）</span></p>
         <div class="pic"><img src="img/ba2-after.jpg" alt="レッスン後、笑顔の受講生" loading="lazy"></div>
       </div>
       <!-- ▼ 掲載イメージ。実際のお声に差し替えてください ▼ -->
@@ -1418,8 +1427,8 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
           <div class="role">Atelier Sitaara 主宰<br>「オトナ女子の自分再発見」ナビゲーター</div>
           <h3>設樂 由美</h3>
           <div class="sig">Yumi Shidara</div>
-          <p>東京生まれ、埼玉育ち。アパレル接客、コスメ販売、介護、看護、不動産仲介などを経て、<strong>「メイクレッスン×相談×占い」ナビゲーター</strong>に。看護・介護の経験を経て、これまで多くの女性の人生に寄り添ってきました。</p>
-          <p>自身の<strong>障害児子育ての経験</strong>から、現役の子育てママさんたちからの相談は絶えません。今度は、あなたの「これから」を応援します。</p>
+          <p>東京生まれ、埼玉育ち。アパレル接客、コスメ販売、介護、看護、不動産仲介を経て、<strong>「メイクレッスン×相談×占い」のナビゲーター</strong>に。現場で出会った多くの女性の人生に、寄り添ってきました。</p>
+          <p>自身の<strong>障害児子育ての経験</strong>から、子育て中のママからの相談も絶えません。今度は、あなたの「これから」を。</p>
           <span class="motto">座右の銘「死ぬまで生きる！」</span>
           <div class="career"><span>アパレル接客</span><span>コスメ販売</span><span>介護</span><span>看護</span><span>不動産仲介</span><span>子育て相談</span></div>
         </div>
@@ -1452,7 +1461,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
           <h3>オトナ女子のメイクレッスン</h3>
         </div>
         <div class="body">
-          <p class="desc">いつものメイク用品の使い方で、驚愕の「美人力」バージョンアップ。高額で新しい化粧品を揃えなくて大丈夫。今のあなたを輝かせるメイクのポイントを探します。</p>
+          <p class="desc">いつものメイク用品の使い方を変えるだけで、「美人力」がひと回りアップ。新しい化粧品は要りません。今のあなたが輝くポイントを一緒に探します。</p>
           <ul>
             <li>今までメイクを習ったことがない</li>
             <li>自分に自信がなくなってきた</li>
@@ -1489,7 +1498,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
           <h3>―はぐれた自分と繋がる― 対話プログラム</h3>
         </div>
         <div class="body">
-          <p class="desc">人生の折り返し地点で自分とはぐれたことに気付き、立ち止まり、「これからの私」とつながる3ステップ。</p>
+          <p class="desc">人生の折り返しで「自分とはぐれた」と気づいた人のための、3ステップの対話プログラム。</p>
           <div class="steps">
             <div><b>STEP 1</b><span>これまでの私を整理する</span></div>
             <div><b>STEP 2</b><span>「これからの私」を考える</span></div>
@@ -1507,7 +1516,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
           <h3>Mayaカレンダーでみる<br>あなたの魅力と流れ</h3>
         </div>
         <div class="body">
-          <p class="desc">生まれ持った魅力と、いまの流れを読み解きます。対話セッションと組み合わせると、「これからの私」がより立体的に見えてきます。</p>
+          <p class="desc">生まれ持った魅力と、いまの流れを読み解きます。対話と組み合わせると、「これからの私」が立体的に見えてきます。</p>
           <ul>
             <li>自分の強みを客観的に知りたい</li>
             <li>いま動くべきか、待つべきか迷っている</li>
@@ -1571,7 +1580,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
     <div class="faq-list rv">
       <details>
         <summary><span class="q">Q</span>高額な化粧品を買わされたりしませんか？</summary>
-        <div class="a">ありません。Atelier Sitaaraは「売りつけないメイクレッスン」です。化粧品の販売は行っておらず、いつものポーチの中身でレッスンします。</div>
+        <div class="a">ありません。化粧品の販売はしていません。いつものポーチの中身でレッスンします。</div>
       </details>
       <details>
         <summary><span class="q">Q</span>メイクを習ったことがなくても大丈夫ですか？</summary>
@@ -1591,7 +1600,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
       </details>
       <details>
         <summary><span class="q">Q</span>LINE登録をすると、しつこく連絡が来ませんか？</summary>
-        <div class="a">ご安心ください。メルマガは「読みたいときに読む」スタンスでお届けします。しつこい勧誘は一切なく、いつでもブロック・解除いただけます。</div>
+        <div class="a">来ません。メルマガは読みたいときに読むスタンスで、いつでも解除できます。</div>
       </details>
     </div>
   </div>
@@ -1638,7 +1647,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
   <div class="wrap">
     <div class="script gold-text rv">Atelier Sitaara</div>
     <p class="tag rv">美しさは、あなたの中にある</p>
-    <p class="msg rv">もう1度、私を生きる。その最初の一歩を、ここから。「私も変われる！」と思えた今が、いちばんいいタイミングです。</p>
+    <p class="msg rv">もう1度、私を生きる。その最初の一歩を、ここから。思い立った今が、いちばんいいタイミングです。</p>
     <div class="closing-cards">
       <div class="closing-card rv">
         <span class="pill">無料</span>
@@ -1653,7 +1662,7 @@ details,details:nth-child(even){border:0;border-bottom:1px solid rgba(217,169,63
       <div class="closing-card rv">
         <span class="pill">予約</span>
         <h3>ご予約・お問い合わせ</h3>
-        <p>レッスンのご予約、無料オンライン相談のお申し込みはこちらから。売り込みは一切しません。</p>
+        <p>レッスンのご予約、無料オンライン相談のお申し込みはこちらから。売り込みはしません。</p>
         <a class="btn btn-gold" href="#form">ご予約・お問い合わせはこちら</a>
       </div>
     </div>
